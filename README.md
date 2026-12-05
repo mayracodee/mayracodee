@@ -10,11 +10,17 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/mayracodee/">LinkedIn</a>
-&nbsp; • &nbsp;
-<a href="https://mayracodee.github.io/portfolio/">Portfólio</a>
+<a href="https://www.linkedin.com/in/mayracodee/">
+  <img src="https://img.shields.io/badge/LINKEDIN-806052?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="https://mayracodee.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-D8BCA5?style=for-the-badge&labelColor=D8BCA5" alt="Portfólio" />
+</a>
+
 
 </div>
+
 
 ---
 
