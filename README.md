@@ -1,19 +1,27 @@
 
-<p align="center">
-  <img src="./banner-mayracodee.png" width="100%" alt="Mayra Codee" />
-</p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mayracodee/">LinkedIn</a>
-  &nbsp; • &nbsp;
-  <a href="https://mayracodee.github.io/portfolio/">Portfólio</a>
-</p>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D8BCA5,100:806052&height=220&section=header&text=MAYRA%20CODEE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%" alt="Mayra Codee" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=1000&color=D8BCA5&center=true&vCenter=true&width=750&height=50&lines=ANALISE+DE+SISTEMAS+%7C+QA+%7C+FRONT-END;DESENVOLVIMENTO+WEB+E+QUALIDADE+DE+SOFTWARE;TRANSFORMANDO+PROBLEMAS+EM+SOLUCOES" alt="Apresentação profissional" />
+
+</div>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mayracodee/">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="https://mayracodee.github.io/portfolio/">Portfólio</a>
+
+</div>
 
 ---
 
+
 <hr />
 
-<h2>💜 Sobre mim</h2>
+<h2>🤎 Sobre mim</h2>
 
 <p>
 Sou formada em Análise e Desenvolvimento de Sistemas e tenho interesse em Análise de Sistemas, Qualidade de Software (QA) e Desenvolvimento Front-End.
@@ -158,17 +166,6 @@ Aplicação web para busca e consulta de oportunidades de emprego, com integraç
 </p>
 
 
-<!--
-**mayracodee/mayracodee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:806052,100:D8BCA5&height=110&section=footer" width="100%" alt="" />
+</div>
